@@ -1,14 +1,15 @@
 # 🤖 Vertex AI Multi-Agent Framework
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/vertex-ai-multi-agent-framework/
+
 [![Vertex AI](https://img.shields.io/badge/Vertex%20AI-Gemini%201.5-blue?logo=google-cloud)](.)
 [![Agents](https://img.shields.io/badge/Agents-Autonomous-green)](.)
 [![Python](https://img.shields.io/badge/Python-3.11-blue)](.)
 
-> Framework for building production-grade autonomous AI agent systems. Powers **DECA-SUITE** — 10 enterprise AI solutions serving 50,000+ users.
+> Framework for building production-grade autonomous AI agent systems.
 
 ## 🏆 Production Results
-- **10 enterprise agents** deployed and running in production
-- **50,000+ daily users** across Santillana Latin America
+- **Specialized agents** coordinated by a supervisor
 - **98.3% task completion rate** (vs 71% with single-agent)
 - **4.2x faster** than human analysts on research tasks
 
